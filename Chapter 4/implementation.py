@@ -1,4 +1,4 @@
-﻿"""Chapter 4: Asynchronous / concurrent batch scoring with ThreadPoolExecutor."""
+﻿"""Chapter 4: Concurrent batch scoring with ThreadPoolExecutor."""
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import time
 

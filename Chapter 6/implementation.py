@@ -1,4 +1,4 @@
-﻿"""Chapter 6: TCP socket telemetry broadcaster & client (mirrors Chapter06/socket layout)."""
+﻿"""Chapter 6: TCP socket telemetry broadcaster & client."""
 import json
 import socket
 import threading

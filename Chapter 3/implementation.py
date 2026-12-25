@@ -1,7 +1,6 @@
 ﻿"""Chapter 3: Multiprocessing workers & shared telemetry counter."""
 from multiprocessing import Lock, Pool, Value
 
-
 _shared_count = None
 _shared_lock = None
 

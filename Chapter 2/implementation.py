@@ -13,7 +13,7 @@ def ingest_frames(buffer: queue.Queue, capacity_sem: threading.Semaphore, count:
         print(f"[CH2-PRODUCER] Queued frame {frame_id}")
 
 
-def process_frames(buffer: queue.Queue, capacity_sem: threading.Semaphore, total: int, lock: threading.Lock) -> None:
+def process_frames(buffer: queue.Queue, capacity_sem: threading.Semaphore, lock: threading.Lock) -> None:
     processed = 0
     while True:
         item = buffer.get()
@@ -35,7 +35,7 @@ def run_demo() -> None:
     stats_lock = threading.Lock()
 
     producer = threading.Thread(target=ingest_frames, args=(frame_buffer, slots, 6))
-    consumer = threading.Thread(target=process_frames, args=(frame_buffer, slots, 6, stats_lock))
+    consumer = threading.Thread(target=process_frames, args=(frame_buffer, slots, stats_lock))
 
     producer.start()
     consumer.start()
